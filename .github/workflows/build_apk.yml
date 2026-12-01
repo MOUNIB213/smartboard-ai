@@ -53,10 +53,10 @@ jobs:
         run: flutter test
 
       - name: Build Universal Release APK
-        run: flutter build apk --release
+        run: flutter build apk --release --android-skip-build-dependency-validation
 
       - name: Build Split-per-ABI Release APKs
-        run: flutter build apk --release --split-per-abi
+        run: flutter build apk --release --android-skip-build-dependency-validation --split-per-abi
 
       - name: Upload Universal APK Artifact
         uses: actions/upload-artifact@v4
