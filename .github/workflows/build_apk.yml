@@ -44,6 +44,8 @@ jobs:
             cp /tmp/fw_tmp/tmp_app/android/gradlew.bat "$GITHUB_WORKSPACE/android/gradlew.bat"
             cp /tmp/fw_tmp/tmp_app/android/gradle/wrapper/gradle-wrapper.jar "$GITHUB_WORKSPACE/android/gradle/wrapper/gradle-wrapper.jar"
             chmod +x "$GITHUB_WORKSPACE/android/gradlew"
+            cp /tmp/fw_tmp/tmp_app/android/settings.gradle.kts "$GITHUB_WORKSPACE/android/settings.gradle.kts"
+            cp /tmp/fw_tmp/tmp_app/android/gradle/wrapper/gradle-wrapper.properties "$GITHUB_WORKSPACE/android/gradle/wrapper/gradle-wrapper.properties"
           fi
 
       - name: Static Code Analysis
