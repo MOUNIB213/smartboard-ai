@@ -8,7 +8,7 @@ plugins {
 
 android {
     namespace = "com.smartboard.ai"
-    compileSdk = 35
+    compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
