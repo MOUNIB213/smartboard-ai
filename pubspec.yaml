@@ -29,7 +29,7 @@ dependencies:
   web_socket_channel: ^3.0.1
 
   # Files, Images, PDF, Office & Export
-  file_picker: ^8.1.2
+  file_picker: any
   image_picker: ^1.1.2
   pdf: ^3.11.1
   printing: ^5.13.2
