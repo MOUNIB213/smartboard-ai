@@ -39,7 +39,7 @@ class ShapeRecognizer {
 
     final width = maxX - minX;
     final height = maxY - minY;
-    final diag = math.hypot(width, height);
+    final diag = _hypot(width, height);
     if (diag < 20 || pathLength < 20) return null;
 
     final first = points.first.offset;
@@ -73,7 +73,7 @@ class ShapeRecognizer {
     for (final p in points) {
       final nx = (p.x - center.dx) / rx;
       final ny = (p.y - center.dy) / ry;
-      final r = math.hypot(nx, ny);
+      final r = _hypot(nx, ny);
       ellipseErrSum += (r - 1.0).abs();
     }
     final meanEllipseErr = ellipseErrSum / points.length;
@@ -152,10 +152,12 @@ class ShapeRecognizer {
     }
   }
 
+  static double _hypot(double a, double b) => math.sqrt(a * a + b * b);
+
   static double _perpDistance(Offset p, Offset a, Offset b) {
     final dx = b.dx - a.dx;
     final dy = b.dy - a.dy;
-    final mag = math.hypot(dx, dy);
+    final mag = _hypot(dx, dy);
     if (mag == 0) return (p - a).distance;
     return ((p.dx - a.dx) * dy - (p.dy - a.dy) * dx).abs() / mag;
   }
