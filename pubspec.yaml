@@ -1,0 +1,58 @@
+name: smartboard_ai
+description: "SmartBoard AI - السبورة الرقمية الذكية الشاملة للكتابة والرسم والتعليم والعرض التفاعلي والذكاء الاصطناعي"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management & Architecture
+  flutter_riverpod: ^2.5.1
+  uuid: ^4.4.2
+  intl: ^0.19.0
+
+  # Local Database & Secure Storage
+  sqflite: ^2.3.3+1
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  shared_preferences: ^2.3.2
+  flutter_secure_storage: ^9.2.2
+
+  # Networking, AI & Real-time Collaboration
+  http: ^1.2.2
+  web_socket_channel: ^3.0.1
+
+  # Files, Images, PDF, Office & Export
+  file_picker: ^8.1.2
+  image_picker: ^1.1.2
+  pdf: ^3.11.1
+  printing: ^5.13.2
+  pdfx: ^2.6.0
+  archive: ^3.6.1
+  xml: ^6.5.0
+  share_plus: ^10.0.2
+  flutter_svg: ^2.0.10+1
+
+  # Audio, Video & Permissions
+  record: ^5.1.2
+  just_audio: ^0.9.40
+  video_player: ^2.9.1
+  permission_handler: ^11.3.1
+
+  # Math & Vector UI
+  math_expressions: ^2.6.0
+  lucide_icons: ^0.257.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
